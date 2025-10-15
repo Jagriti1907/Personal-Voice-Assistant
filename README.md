@@ -80,3 +80,19 @@ This project is licensed under the MIT License. See the LICENSE file for more de
 
 *   This project was inspired by the desire to create a helpful and interactive personal assistant. 
 *   Special thanks to the developers of the open-source libraries and APIs used in this project.
+
+
+NOTE : ## Configuration
+
+To run this application, you will need to provide your own OpenWeatherMap API key.
+
+1.  Sign up for a free account at [OpenWeatherMap](https://openweathermap.org/) to get your personal API key.
+2.  In the root directory of the project, create a new file named `.env`.
+3.  Add your API key to the `.env` file in the following format:
+4.      API_KEY="YOUR_API_KEY_HERE"
+
+    4.  Save the file. The application is now ready to run.
+  
+    5.  REMEMBER: to run this aaplication you have to create your own api key from the open weather app
+    6.  (This are for security concerns to ensure and safeguard the own created self api
+   
